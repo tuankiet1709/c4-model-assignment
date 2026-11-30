@@ -1,6 +1,6 @@
 # Bookstore System — C4 Model Assignment
 
-This workspace documents the **Bookstore System** with the [C4 model](https://c4model.com/), written as [Structurizr DSL](https://github.com/structurizr/dsl).
+This workspace documents the **Bookstore System** with the [C4 model](https://c4model.com/), written as [Structurizr DSL](https://docs.structurizr.com/dsl).
 
 The system lets a **public user** browse and buy books, an **authorized user** search the catalog and place orders, and an **internal user** manage books and purchases. It uses an external **Identity Provider System** for authorization, collects book details from an external **Publisher System**, and asks a third-party **Shipping Service** to deliver orders.
 
@@ -53,8 +53,6 @@ Change a `.dsl` file, then refresh the browser. Structurizr reloads the workspac
 | AWS deployment | `bookstore-system/workspace.dsl` |
 | Colors and shapes | `styles.dsl` |
 
-The same steps are written out in [GETTING_STARTED.md](GETTING_STARTED.md).
-
 ## Diagrams
 
 ### System context
@@ -103,3 +101,8 @@ CI/CD from a source commit through CodePipeline, CodeBuild, Amazon ECR, and Amaz
 - `bookstore-system/bookstore-system.dsl` — containers, components, relationships, and views
 - `bookstore-system/workspace.dsl` — production deployment
 - `styles.dsl` — shared element styles
+
+## More Reference Resources
+- [Structurizr Document Reference](https://docs.structurizr.com/)
+- [Structurizr Example](https://docs.structurizr.com/dsl/example)
+- [Structurizr Github](https://github.com/structurizr)
